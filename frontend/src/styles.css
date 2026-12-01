@@ -138,3 +138,52 @@ figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap
   .recomendacao .manchete { font-size: 1.25rem; }
   .persona { flex-direction: column; }
 }
+
+/* ------------------------------------------------------------------
+   Layout compacto: textos, espaçamentos e componentes menores
+   ------------------------------------------------------------------ */
+:root { font-size: 14px; line-height: 1.45; }
+.app { max-width: 1200px; padding: 0 1.25rem 2rem; }
+h2 { font-size: 1.1rem; }
+h3 { font-size: .95rem; margin-top: 1rem; }
+
+.cabecalho { padding: 1rem 0 .75rem; }
+.cabecalho h1 { font-size: 1.45rem; }
+.cabecalho p { font-size: .9rem; }
+.abas button { padding: .35rem .8rem; font-size: .88rem; }
+
+.cartao { padding: 1rem 1.1rem; margin-bottom: .75rem; border-radius: 10px; }
+.persona { padding: .75rem 1rem; gap: .75rem; margin-bottom: .75rem; }
+.persona h3 { font-size: .95rem; }
+.persona p { font-size: .88rem; }
+.avatar { flex: 0 0 40px; width: 40px; height: 40px; font-size: .85rem; }
+
+.grade-3 { gap: .6rem .9rem; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.campo .rotulo { font-size: .8rem; }
+.campo input, .faixas input { padding: .35rem .5rem; font-size: .9rem; }
+.campo.check { padding-top: 1.2rem; }
+.dica, .msg-erro { font-size: .75rem; }
+.faixas th { font-size: .78rem; }
+
+.btn-principal { padding: .55rem 1.1rem; font-size: .92rem; }
+.btn-sec { padding: .3rem .65rem; font-size: .82rem; }
+.rodape-form { margin-top: .9rem; }
+
+.recomendacao .manchete { font-size: 1.25rem; }
+.recomendacao .sub { font-size: .9rem; }
+.indicadores { gap: .6rem; margin: .75rem 0; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.indicador { padding: .55rem .75rem; }
+.ind-titulo { font-size: .72rem; }
+.ind-valor { font-size: 1.1rem; }
+.ind-detalhe { font-size: .72rem; }
+.grafico svg { max-height: none; }
+
+.tabela { font-size: .82rem; }
+.tabela th, .tabela td { padding: .35rem .45rem; }
+.tabela.compacta { font-size: .8rem; }
+.passos li { margin-bottom: .4rem; font-size: .9rem; }
+.justificativas, .verificacao, .nota, .fontes { font-size: .8rem; }
+.katex { font-size: 1.05em; }
+button { font: inherit; }
+.btn-link { font-size: .82rem; }
+.campo.check span { font-size: .85rem; }

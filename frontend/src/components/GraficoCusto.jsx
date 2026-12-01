@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { brl, num } from '../formato'
 
-const W = 720, H = 320, M = { t: 18, r: 20, b: 46, l: 78 }
+const W = 940, H = 320, M = { t: 18, r: 20, b: 46, l: 78 }
 
 // Curva do custo anual total C(Q), por partes (uma cor por faixa de preço).
 export default function GraficoCusto({ resultado, unidade }) {
