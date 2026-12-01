@@ -1,0 +1,52 @@
+{
+  "versao": 1,
+  "cenarios": [
+    {
+      "nome_persona": "Rosa Tavares",
+      "item": "Polpa de açaí congelada",
+      "unidade": "kg",
+      "descricao": "Cenário base da persona",
+      "demanda_anual": 9600,
+      "custo_pedido": 220,
+      "taxa_manutencao": 0.3,
+      "faixas_preco": [
+        {
+          "quantidade_minima": 0,
+          "preco_unitario": 12.8
+        },
+        {
+          "quantidade_minima": 500,
+          "preco_unitario": 11.5
+        },
+        {
+          "quantidade_minima": 1000,
+          "preco_unitario": 10.5
+        }
+      ],
+      "lote_minimo": 0,
+      "capacidade_maxima": 1200,
+      "validade_dias": 180,
+      "prazo_entrega_dias": 3,
+      "lote_atual": 185,
+      "lote_inteiro": false
+    },
+    {
+      "nome_persona": "Rosa Tavares",
+      "item": "Açúcar cristal",
+      "unidade": "kg",
+      "descricao": "Insumo sem desconto, com prateleira limitada",
+      "demanda_anual": 3600,
+      "custo_pedido": 35,
+      "taxa_manutencao": 0.25,
+      "faixas_preco": [
+        {
+          "quantidade_minima": 0,
+          "preco_unitario": 4.6
+        }
+      ],
+      "capacidade_maxima": 300,
+      "prazo_entrega_dias": 1,
+      "lote_atual": 100
+    }
+  ]
+}

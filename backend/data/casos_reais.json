@@ -1,0 +1,60 @@
+{
+  "descricao": "Casos reais publicados usados para validar o modelo. Cada caso traz os parâmetros medidos pelos autores, o lote que a empresa praticava e o LEC que os autores calcularam.",
+  "casos": [
+    {
+      "id": "solados-es-2018",
+      "fonte": "GOMES, R. J. et al. Aplicação do Lote Econômico de Compra em uma empresa de injeção de solados para calçados em Cachoeiro de Itapemirim – ES. Revista Dimensão Acadêmica, v. 3, n. 2, jul./dez. 2018.",
+      "url": "https://multivix.edu.br/wp-content/uploads/2019/04/revista-dimensao-academica-v03-n02-artigo06.pdf",
+      "item": "Matéria-prima para solados",
+      "unidade": "kg",
+      "demanda_anual": 156000,
+      "custo_pedido": 512.93,
+      "taxa_manutencao": 0.2832,
+      "preco_unitario": 9.50,
+      "lote_praticado": 13000,
+      "lote_artigo": 7713,
+      "custo_variavel_praticado_artigo": 23642.76,
+      "custo_variavel_lec_artigo": 20634.13
+    },
+    {
+      "id": "grafica-toner-cor",
+      "fonte": "SILVA, T. O. et al. Análise da gestão de estoques através da curva ABC e lote econômico de compra: estudo de caso em uma empresa gráfica digital. Revista Produção Industrial & Serviços, v. 5, n. 2, p. 42-52, 2018.",
+      "url": "https://periodicos.uem.br/ojs/index.php/rev_prod/article/download/52413/pdf",
+      "item": "Toner colorido", "unidade": "un",
+      "demanda_anual": 36, "custo_pedido": 11.40, "taxa_manutencao": 0.16, "preco_unitario": 570.00,
+      "lote_praticado": 3, "lote_artigo": 3.04
+    },
+    {
+      "id": "grafica-toner-preto",
+      "fonte": "SILVA, T. O. et al. (2018), Revista Produção Industrial & Serviços, v. 5, n. 2.",
+      "url": "https://periodicos.uem.br/ojs/index.php/rev_prod/article/download/52413/pdf",
+      "item": "Toner preto", "unidade": "un",
+      "demanda_anual": 72, "custo_pedido": 9.20, "taxa_manutencao": 0.16, "preco_unitario": 230.00,
+      "lote_praticado": 6, "lote_artigo": 6.07
+    },
+    {
+      "id": "grafica-papel-a4",
+      "fonte": "SILVA, T. O. et al. (2018), Revista Produção Industrial & Serviços, v. 5, n. 2.",
+      "url": "https://periodicos.uem.br/ojs/index.php/rev_prod/article/download/52413/pdf",
+      "item": "Papel A4 (pct. 500 fls)", "unidade": "pct",
+      "demanda_anual": 540, "custo_pedido": 2.50, "taxa_manutencao": 0.17, "preco_unitario": 17.40,
+      "lote_praticado": 45, "lote_artigo": 29.94
+    },
+    {
+      "id": "grafica-papel-grande",
+      "fonte": "SILVA, T. O. et al. (2018), Revista Produção Industrial & Serviços, v. 5, n. 2.",
+      "url": "https://periodicos.uem.br/ojs/index.php/rev_prod/article/download/52413/pdf",
+      "item": "Papel gráfico grandes formatos", "unidade": "un",
+      "demanda_anual": 72, "custo_pedido": 11.25, "taxa_manutencao": 0.29, "preco_unitario": 125.00,
+      "lote_praticado": 6, "lote_artigo": 6.70
+    },
+    {
+      "id": "grafica-percalux",
+      "fonte": "SILVA, T. O. et al. (2018), Revista Produção Industrial & Serviços, v. 5, n. 2.",
+      "url": "https://periodicos.uem.br/ojs/index.php/rev_prod/article/download/52413/pdf",
+      "item": "Percalux", "unidade": "un",
+      "demanda_anual": 32.4, "custo_pedido": 32.18, "taxa_manutencao": 0.23, "preco_unitario": 247.50,
+      "lote_praticado": 3, "lote_artigo": 6.11
+    }
+  ]
+}
