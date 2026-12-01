@@ -19,7 +19,7 @@ function CartaoPersona() {
         <p className="sobretitulo">Persona</p>
         <h3>Rosa Tavares, 41 — dona de uma sorveteria de bairro em Belém</h3>
         <p>
-          Compra polpa de açaí congelada de uma cooperativa toda semana, “para não lotar o freezer”.
+          Compra polpa de açaí congelada de uma fábrica toda semana, “para não lotar o freezer”.
           Paga frete refrigerado a cada entrega e nunca aproveita o desconto por volume. <b>Dor:</b> não sabe
           se compensa comprar mais de uma vez. <b>Sucesso:</b> reduzir o custo anual da polpa sem estourar
           o freezer (1.200 kg) nem a validade.

@@ -68,7 +68,7 @@ O banco é **SQLite** (biblioteca padrão do Python) — não precisa instalar n
 ## Instalação e execução
 
 ```bash
-git clone https://github.com/<seu-usuario>/lote-otimo.git
+git clone https://github.com/Gegelim/lote-otimo.git
 cd lote-otimo
 ```
 
